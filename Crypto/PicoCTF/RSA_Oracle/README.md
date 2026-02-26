@@ -7,7 +7,7 @@
 > Decrypt the password and use it to decrypt the message.  
 > The oracle can decrypt anything except the password.
 
-![Problem Image](Rsa_Oracle.png)
+![Problem Image](assets/Rsa_Oracle.png)
 
 ## Solution Steps I Used
 
@@ -22,13 +22,13 @@
 
     Next, I tested how the encryption works by encrypting the same text twice to verify if the encryption method is consistent across        requests. After trying this, I observed that encrypting the same text multiple times produces the same output each time, which           suggests that the encryption process is deterministic.
 
-    ![Testing Encryption Consistency](Enc_Check.png)
+    ![Testing Encryption Consistency](assets/Enc_Check.png)
 
 3. **Attempting Direct Decryption of the Password**
 
     I attempted to decrypt the password directly through the oracle, but the program prevented it. The oracle rejected any attempts to        decrypt the encrypted password directly.
 
-    ![Testing Encryption Consistency](Dec_check.png)
+    ![Testing Encryption Consistency](assets/Dec_check.png)
 
 4. **Using the RSA Multiplicative Property for Decryption**
 
@@ -127,13 +127,13 @@
     
     To verify the correctness of the decrypted password, I encrypted it again using the oracle. The resulting encrypted value matched        the one provided in the given file, confirming the password was correct.
     
-    ![Password Verification](pass_var.png)
+    ![Password Verification](assets/pass_var.png)
     
 6. **Decrypting the Flag with OpenSSL**
     
     In the problem, we found a hint suggesting the use of OpenSSL to decrypt the message. Using the decrypted password, I utilized           OpenSSL to decrypt the message and retrieve the flag.
     
-    ![hint](Openssl Hint.png)
+    ![hint](assets/Openssl_Hint.png)
     
     The command I used was:
     
@@ -143,7 +143,7 @@
     
     **Output**:
     
-    ![Flag](flag.png)
+    ![Flag](assets/flag.png)
 
 **Flag**:
 ```flag

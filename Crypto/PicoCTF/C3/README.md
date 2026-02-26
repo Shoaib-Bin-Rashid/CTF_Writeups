@@ -10,7 +10,7 @@ Enclose the flag in our wrapper for submission. If the flag was "example" you wo
 ---
 
 ### Problem Images
-![Problem Image 1](c3.png)
+![Problem Image 1](assets/c3.png)
 
 ---
 
@@ -119,7 +119,7 @@ for i in range(len(chars)):
 ## Solution Output
 The code produced an output that resembled the flag. Here’s a screenshot of the result:
 
-![Solve](solve.png)
+![Solve](assets/solve.png)
 
 ## Flag
 ```flag

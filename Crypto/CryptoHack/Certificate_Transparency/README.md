@@ -42,13 +42,13 @@ I attempted to search for certificates in the [crt.sh](https://crt.sh) Certifica
 Since searching by the modulus and exponent did not produce results, I broadened the search using the base domain `cryptohack.org` on `crt.sh`. This approach yielded a list of subdomains associated with `cryptohack.org`.
 
 **Screenshot of Search Results:**  
-![crt.sh search results for cryptohack.org](Search_res.png)
+![crt.sh search results for cryptohack.org](assets/Search_res.png)
 
 ### Step 4: Identifying the Relevant Subdomain
 Among the listed subdomains, one particular subdomain stood out as it seemed to contain a hint relevant to the challenge. This subdomain followed a pattern suggesting it might contain the flag.
 
 **Screenshot of Subdomain Hint:**  
-![Subdomain hint on crt.sh](subdomain.png)
+![Subdomain hint on crt.sh](assets/subdomain.png)
 
 Upon visiting this subdomain, I successfully located the flag as required by the challenge.
 
