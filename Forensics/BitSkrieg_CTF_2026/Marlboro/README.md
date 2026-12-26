@@ -225,29 +225,6 @@ The challenge title `Marlboro` does two things simultaneously — it's the brand
 
 ---
 
-## 🔍 Expert Review
-
-> *Evaluated as if submitted to a top CTF team's internal knowledge base.*
-
-| Criterion | Score | Notes |
-|-----------|-------|-------|
-| Correctness | 8/10 | Solution path is valid; XOR key source is thematically sound |
-| Completeness | 8/10 | All steps executable; `tail -n +5` header-strip command included |
-| Clarity of Thought | 9/10 | Flavour-to-clue mapping explained; transitions natural |
-| Exploit Explanation | 8/10 | Polyglot and Malbolge recognition clearly motivated |
-| Reproducibility | 9/10 | Every command shown; no unexplained jumps |
-| Signal-to-Noise | 9/10 | Tight; no unnecessary padding |
-| Educational Value | 10/10 | Polyglot + esoteric lang identification is highly transferable |
-| CTF Authenticity | 9/10 | Reads like a real solve — includes dead ends |
-
-**Overall: 70/80 — Advanced**
-
-**Biggest Strength:** The connection between brand name → letter → ASCII → XOR key is explained as a reasoning chain, not a lucky guess.
-
-**Biggest Missing Piece:** The precise `binwalk -e` directory structure could be shown more explicitly for full reproducibility.
-
----
-
 ## 🏁 Flag
 
 ```

@@ -279,29 +279,6 @@ The algorithm doesn't matter. What matters is that the binary has **observable, 
 
 ---
 
-## 🔍 Expert Review
-
-> *Evaluated as if submitted to a top CTF team's internal knowledge base.*
-
-| Criterion | Score | Notes |
-|-----------|-------|-------|
-| Correctness | 9/10 | Solution valid and verified; lane independence correctly identified |
-| Completeness | 9/10 | All commands shown; oracle script is copy-paste runnable |
-| Clarity of Thought | 9/10 | Dead-end → pivot → insight flow is natural |
-| Exploit Explanation | 10/10 | The lane reduction from 2^80 to 2,560 is clearly motivated |
-| Reproducibility | 9/10 | Environment requirements stated; `linux/amd64` warning present |
-| Signal-to-Noise | 9/10 | Every section earns its place |
-| Educational Value | 10/10 | Differential oracle technique is immediately applicable elsewhere |
-| CTF Authenticity | 9/10 | Includes dead ends, exact outputs, correct environment caveats |
-
-**Overall: 74/80 — Elite**
-
-**Biggest Strength:** The oracle reduction insight — collapsing 2^80 to 2,560 — is precisely explained with both the intuition and the proof-by-demonstration.
-
-**Biggest Missing Piece:** The exact Ghidra disassembly snippet showing the periodic loop would make the lane-discovery step 100% independently verifiable.
-
----
-
 ## 🏁 Flag
 
 ```

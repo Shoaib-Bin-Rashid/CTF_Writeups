@@ -263,29 +263,6 @@ This is an **integrity-by-design** mechanism. It's not just encryption — it's 
 
 ---
 
-## 🔍 Expert Review
-
-> *Evaluated as if submitted to a top CTF team's internal knowledge base.*
-
-| Criterion | Score | Notes |
-|-----------|-------|-------|
-| Correctness | 10/10 | Algorithm perfectly reproduced; assert confirms exact match |
-| Completeness | 10/10 | 35-line script is copy-paste runnable; assert included |
-| Clarity of Thought | 10/10 | Three-step structure maps directly to code; no hand-waving |
-| Exploit Explanation | 10/10 | Ouroboros design and skip-region mechanism fully unpacked |
-| Reproducibility | 10/10 | Run `python3 solve.py` — that's it |
-| Signal-to-Noise | 9/10 | Dense and purposeful throughout |
-| Educational Value | 10/10 | FNV-1a identification, self-keyed encryption — highly transferable |
-| CTF Authenticity | 9/10 | Exact offsets shown; loose-binary trap explicitly warned |
-
-**Overall: 78/80 — Elite**
-
-**Biggest Strength:** The complete, self-contained solve script with correct constants, correct rotation direction, and a built-in sanity check mirrors the binary's own validation logic.
-
-**One note for perfection:** The exact full value of the decrypt key (not truncated) should appear in the terminal output — the script above produces it, but the displayed output showed `0x75d19584...9a6b` with an ellipsis. Show the full 16-hex-digit key.
-
----
-
 ## 🏁 Flag
 
 ```
