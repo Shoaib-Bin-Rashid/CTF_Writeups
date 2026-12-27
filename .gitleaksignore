@@ -1,0 +1,5 @@
+# CTF challenge values shown inside writeups (recovered keys/flags from public
+# picoCTF / CryptoHack / BitSkrieg challenges) - not live secrets.
+dec2ebbd15e65d9b8bcca5b13d2c1f198efdd786:Forensics/BitSkrieg_CTF_2026/Marlboro/README.md:generic-api-key:59
+dec2ebbd15e65d9b8bcca5b13d2c1f198efdd786:Forensics/BitSkrieg_CTF_2026/Marlboro/README.md:generic-api-key:85
+2c1b5e86b39a2141b4d75b96543c3c1fb431955e:Reverse_Engineering/BitSkrieg_CTF_2026/gcc_Ghost_C_Compiler/README.md:generic-api-key:230

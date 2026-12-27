@@ -49,3 +49,15 @@ Flags are kept inside the individual write-ups, not in this index.
 |-----------|-------|----------|
 | [El Diablo](./Reverse_Engineering/BitSkrieg_CTF_2026/El_Diablo/README.md) (solved after the event; nobody solved it during the CTF) | BitSkrieg CTF 2026 | Reverse Engineering |
 | [gcc (Ghost C Compiler)](./Reverse_Engineering/BitSkrieg_CTF_2026/gcc_Ghost_C_Compiler/README.md) | BitSkrieg CTF 2026 | Reverse Engineering |
+
+## Scope & ethics
+
+These writeups cover challenges from public CTF platforms and events (picoCTF,
+CryptoHack, BitSkrieg CTF). Any keys, certificates, or ciphertexts shown are
+public challenge artifacts, not live secrets. The techniques are for learning and
+for authorised CTF / practice environments only.
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
+
